@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+# Personal import/export data — never commit to the public repo.
+voucher-record-import.json
+voucher-record-export.json
+*-import.json
+*-export.json

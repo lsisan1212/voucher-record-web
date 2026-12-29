@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>消費券紀錄</title>
+<meta name="description" content="澳門消費券紀錄：計最佳組合、餘額、使用紀錄與統計，可與家人共用。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14532d">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="topbar">
+    <div>
+      <div class="topbar-sub" id="topSub">總減額 · 額 $0</div>
+      <div class="topbar-total num" id="topTotal">$0</div>
+    </div>
+    <div class="topbar-right">
+      <button id="shareBtn" class="share-btn" type="button">👤 分享</button>
+      <div class="lang-pill" role="group" aria-label="Language">
+        <button id="langZh" type="button" class="on">繁中</button>
+        <button id="langEn" type="button">EN</button>
+      </div>
+    </div>
+  </header>
+  <div id="notice" class="notice hidden" role="alert"></div>
+  <section id="view"></section>
+</main>
+
+<nav class="bottom-nav" aria-label="Tabs">
+  <div class="bottom-nav-inner" id="tabBar"></div>
+</nav>
+
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button id="modalClose" class="modal-close" type="button" aria-label="Close">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+<input id="importFile" type="file" accept="application/json,.json" hidden>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
